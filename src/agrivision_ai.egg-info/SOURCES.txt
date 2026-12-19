@@ -1,0 +1,13 @@
+README.md
+pyproject.toml
+src/agrivision/__init__.py
+src/agrivision/disease.py
+src/agrivision/explorer.py
+src/agrivision/knowledge.py
+src/agrivision/yield_model.py
+src/agrivision_ai.egg-info/PKG-INFO
+src/agrivision_ai.egg-info/SOURCES.txt
+src/agrivision_ai.egg-info/dependency_links.txt
+src/agrivision_ai.egg-info/requires.txt
+src/agrivision_ai.egg-info/top_level.txt
+tests/test_modules.py

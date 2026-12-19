@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.streamlit/secrets.toml
+data/
+models/
+*.joblib
+*.pkl
+*.pt
+*.pth
+*.onnx
+.env
